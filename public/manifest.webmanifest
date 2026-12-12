@@ -1,0 +1,14 @@
+{
+  "name": "عَوْن | AOUN",
+  "short_name": "عَوْن",
+  "description": "رفيق يومي للتعافي من الإدمان وبناء حياة أفضل.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B3D2E",
+  "theme_color": "#0B3D2E",
+  "icons": [
+    { "src": "/logo.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

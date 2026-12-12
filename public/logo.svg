@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="شعار عَوْن">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0F5A42"/>
+      <stop offset="1" stop-color="#083226"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F0D98A"/>
+      <stop offset="1" stop-color="#C9A227"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#g)"/>
+  <path d="M256 96c-64 42-96 92-96 150 0 62 43 106 96 106s96-44 96-106c0-58-32-108-96-150z" fill="none" stroke="url(#gold)" stroke-width="16" stroke-linejoin="round"/>
+  <path d="M256 392v84" stroke="url(#gold)" stroke-width="16" stroke-linecap="round"/>
+  <path d="M196 420h120" stroke="url(#gold)" stroke-width="16" stroke-linecap="round"/>
+  <path d="M256 214c-26 0-46 20-46 46 0 30 22 52 46 64 24-12 46-34 46-64 0-26-20-46-46-46z" fill="url(#gold)" opacity="0.92"/>
+</svg>
